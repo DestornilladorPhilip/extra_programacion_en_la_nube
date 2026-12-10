@@ -1,0 +1,21 @@
+id,descripcion,categoria,monto,fecha,metodo_pago
+1,Supermercado semanal,Alimentacion,850.50,2026-11-01,Tarjeta
+2,Pasaje metro y autobus,Transporte,65.00,2026-11-02,Efectivo
+3,Recibo de luz CFE,Servicios,420.00,2026-11-03,Transferencia
+4,Entrada de cine,Entretenimiento,180.00,2026-11-04,Tarjeta
+5,Consulta medica general,Salud,500.00,2026-11-05,Efectivo
+6,Comida corrida oficina,Alimentacion,110.00,2026-11-06,Efectivo
+7,Recarga gasolina,Transporte,600.00,2026-11-07,Tarjeta
+8,Plan internet fibra optica,Servicios,549.00,2026-11-08,Transferencia
+9,Suscripcion streaming,Entretenimiento,199.00,2026-11-09,Tarjeta
+10,Compra de medicamentos,Salud,340.75,2026-11-10,Tarjeta
+11,Cafe y pan dulce,Alimentacion,85.00,2026-11-11,Efectivo
+12,Viaje Uber nocturno,Transporte,145.50,2026-11-12,Tarjeta
+13,Recibo de agua potable,Servicios,210.00,2026-11-13,Transferencia
+14,Libro tecnico Python,Educacion,480.00,2026-11-14,Tarjeta
+15,Cena con amigos,Alimentacion,390.00,2026-11-15,Efectivo
+16,Recarga saldo celular,Servicios,200.00,2026-11-16,Transferencia
+17,Boleto concierto,Entretenimiento,750.00,2026-11-17,Tarjeta
+18,Limpieza dental,Salud,650.00,2026-11-18,Transferencia
+19,Despensa frutas y verduras,Alimentacion,275.25,2026-11-19,Efectivo
+20,Mantenimiento bicicleta,Transporte,320.00,2026-11-20,Efectivo
