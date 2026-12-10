@@ -1,0 +1,38 @@
+# Control de Gastos Personales - API
+
+Link de la API en Vercel:https://extraprogramacionenlanube-git-main-computo-en-la-nube.vercel.app  
+
+# De qué es?
+API en FastAPI y Pandas para controlar gastos personales. En vez de usar una base de datos tradicional, guarda y modifica toda la información directo en gastos.csv mediante la API de GitHub.
+## Dependencias
+Para correr el proyecto se necesitan estas librerías:
+* `fastapi`
+* `pandas`
+* `pydantic`
+* `requests`
+* `python-dotenv`
+
+# Variables de entorno
+En Vercel se configuraron estas variables para conectar con GitHub sin exponer el token en el código:
+* `GITHUB_TOKEN` (token de acceso personal de GitHub)
+* `GITHUB_OWNER` (usuario dueño del repositorio)
+* `GITHUB_REPO` (nombre del repositorio)
+* `GITHUB_PATH` (`gastos.csv`)
+
+# CRUD de gastos
+* `GET /gastos` — Muestra todos los gastos registrados.
+* `GET /gastos/{id}` — Busca un gasto por su ID.
+* `POST /gastos` — Crea un gasto nuevo y lo guarda en `gastos.csv`.
+* `PUT /gastos/{id}` — Reemplaza todos los datos de un gasto existente.
+* `PATCH /gastos/{id}` — Modifica solo uno o varios campos de un gasto.
+* `DELETE /gastos/{id}` — Elimina un gasto del archivo.
+
+*Ejemplo para crear (`POST /gastos`):**
+```json
+{
+  "descripcion": "Comida en fonda",
+  "categoria": "Alimentacion",
+  "monto": 120.50,
+  "fecha": "2026-12-09",
+  "metodo_pago": "Efectivo"
+}
