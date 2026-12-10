@@ -18,3 +18,4 @@ id,descripcion,categoria,monto,fecha,metodo_pago
 18,Limpieza dental,Salud,650.0,2026-11-18,Transferencia
 19,Despensa frutas y verduras,Alimentacion,275.25,2026-11-19,Efectivo
 20,Mantenimiento bicicleta,Transporte,320.0,2026-11-20,Efectivo
+21,Boleto,Entretenimiento,15000.0,2026-12-2,Tarjeta
