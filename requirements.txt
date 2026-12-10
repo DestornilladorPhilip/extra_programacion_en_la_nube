@@ -1,0 +1,5 @@
+fastapi
+pandas
+pydantic
+requests
+python-dotenv
